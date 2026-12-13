@@ -1081,6 +1081,8 @@ function generated_files_test {
     assert_line_equals "gitignore excludes O.* build directories" "${top}/.gitignore" "O.*/"
     assert_line_equals "gitignore excludes envPaths" "${top}/.gitignore" "envPaths"
     assert_line_equals "gitignore excludes configure local overrides" "${top}/.gitignore" "/configure/*.local"
+    assert_line_equals "gitignore excludes iocsh history files" "${top}/.gitignore" ".iocsh_history*"
+    assert_line_equals "gitignore excludes work directory" "${top}/.gitignore" "/work/"
 
     assert_line_equals "editorconfig is the top-most file" "${top}/.editorconfig" "root = true"
     assert_line_equals "editorconfig inserts a final newline" "${top}/.editorconfig" "insert_final_newline = true"

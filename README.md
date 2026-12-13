@@ -494,7 +494,7 @@ workspace handling, verdicts, and the run summary) through `test-lib.bash`.
 | 2, generation | `Mouse` / `SR12` | 5 | The same five cases with a capitalized APPNAME in a predefined location |
 | 2, generation | literal substitution | 4 | Allowed underscore and hyphen bytes reach `st.cmd` and `book.toml` literally |
 | 2, generation | generated artifacts | 50 | `st.cmd` and `book.toml` exist; startup is executable and has expanded names, active linStat, diagnostic exports and startup error handling. The PVA group JSON has its typed `+id` and macro gates. No screen files are generated. Dual-startup generation and runtime checks are in `tests/test-dual-startup.bash`. The SRS title carries the APPNAME with no placeholder, and `prepare-runtime.bash` rejects a missing `TOP` with its own message. |
-| 2, generation | generated repository files | 15 | `.gitignore` excludes build outputs, `envPaths`, and local configure overrides; `.editorconfig` and `.gitattributes` carry the editor and line-ending policy; no CI file is generated |
+| 2, generation | generated repository files | 17 | `.gitignore` excludes build outputs, `envPaths`, local configure overrides, IOC shell history files, and the `work` directory; `.editorconfig` and `.gitattributes` carry the editor and line-ending policy; no CI file is generated |
 | 2, generation | abort paths after the EPICS check | 4 | User refusal at the location prompt, same-directory invocation, and both makeBaseApp.pl failures abort with stable diagnostics |
 | 2, generation | iocBoot path resolution | 3 | Explicit `-n` and `-d` values resolve to the actual makeBaseApp.pl iocBoot directory |
 | 2, generation | generated git state | 17 | The `git add .`-staged repo tracks the expected sources and excludes screen files and build residue |
@@ -507,7 +507,7 @@ workspace handling, verdicts, and the run summary) through `test-lib.bash`.
 | 2, build | recovery offer | 11 | Recovery recommends one installed version in the recorded scope (same line preferred, else highest), writes `RELEASE.local` only on a piped `y`, and writes nothing on decline, absent terminal, off-layout path, or relocated root |
 | 2, build | site-target discoverability | 6 | `make site-help` lists `conf` and `site-help` with descriptions in both base-live and base-missing modes, adds the recovery target when the base is missing, and leaves base's own `help` unwarned on a plain make |
 
-Total: 205 assertions; Phase 1 has 33, the Phase 2 generation group 109, and
+Total: 207 assertions; Phase 1 has 33, the Phase 2 generation group 111, and
 the build group 63.
 
 ### Requirements

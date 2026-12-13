@@ -136,6 +136,10 @@ auto_positions.sav*
 /*App/Db/*#
 /*Boot/*/*.log
 /*Boot/*/*.states
+.iocsh_history*
+
+# Local scratch and private configuration
+/work/
 
 # General
 
